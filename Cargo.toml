@@ -1,0 +1,16 @@
+[package]
+name = "property-media-multipart"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Async Rust service for property-management media uploads"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+
+[[bin]]
+name = "property-media-service"
+path = "src/main.rs"
+
+[profile.release]
+strip = true
